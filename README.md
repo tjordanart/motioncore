@@ -61,7 +61,17 @@ The project focuses on keyframe-based animation, interactive editing tools, and 
 - **Eclipse IDE** — Development environment
 - **GitHub** — Version control and project hosting
 
-## How to Run
+## Downloads
+
+**MotionCore v1 — Early Development Build**
+
+[Download MotionCore_v1.jar](releases/MotionCore_v1.jar)
+
+Requires Java 17 or later.
+
+This is an early build of MotionCore. Features and functionality are still actively being developed.
+
+## How to Run from Source
 
 Clone the repository:
 
